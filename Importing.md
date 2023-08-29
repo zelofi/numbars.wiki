@@ -2,7 +2,7 @@ To import numbars, do the following:
 ```
 import numbars
 ```
-- OR:
+OR:
 ```
 import numbars as n
 ```
